@@ -114,9 +114,7 @@ Ophanim is an ongoing investigation, not a claim of established architectural su
 
 ## Reproducibility
 
-The repository contains experimental implementations, analysis scripts, mathematical audit scripts, and recorded results.
-
-The November 2026 experiment configuration and dependencies should be documented alongside the implementation before independent reproduction is claimed.
+Code, analysis scripts, mathematical audits, and experimental results are provided in this repository. Experiment configurations and dependencies are documented alongside the implementation where applicable.
 
 ## License
 
